@@ -49,11 +49,3 @@ in the ad — good territory for interview follow-up questions:
   React Server Component, keeping only the form/table interactivity client-side.
 - **Pagination UI**: the API already paginates (`Medicine::paginate(10)`) — wire up
   next/prev controls in the frontend.
-
-## Interview talking points
-
-Since this is a healthcare-adjacent role, be ready to discuss things a pharmacy
-system would care about beyond plain CRUD: audit trails (who changed a stock level
-and when), soft deletes vs hard deletes for regulatory record-keeping, and validation
-around things like expiry dates and controlled substance handling. You don't need to
-build all of this — just be able to talk through the tradeoffs.
