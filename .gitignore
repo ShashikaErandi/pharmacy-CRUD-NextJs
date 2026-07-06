@@ -1,0 +1,8 @@
+frontend/node_modules/
+backend/vendor/
+.env
+backend/.env
+frontend/dist/
+backend/storage/*.key
+backend/public/hot
+backend/public/storage
